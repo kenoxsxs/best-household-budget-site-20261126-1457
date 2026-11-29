@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKu — Anggaran Rumah Tangga</title>
+<meta name="description" content="DompetKu membantu keluarga mencatat pemasukan dan pengeluaran, mengatur anggaran tiap kategori, dan melihat laporan bulanan — semua tersimpan di perangkat Anda.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/dashboard" aria-label="DompetKu — beranda">
+      <span class="brand-mark" aria-hidden="true">Dk</span>
+      <span class="brand-text"><strong>DompetKu</strong><small>Anggaran Rumah Tangga</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/pengeluaran" data-route="pengeluaran">Pengeluaran</a>
+      <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+      <a href="#/laporan" data-route="laporan">Laporan</a>
+      <a href="#/pengaturan" data-route="pengaturan">Pengaturan</a>
+    </nav>
+    <div class="header-month">
+      <label for="monthSelect">Bulan</label>
+      <select id="monthSelect" aria-label="Pilih bulan"></select>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>DompetKu</strong> — anggaran rumah tangga yang rapi, tanpa akun, tanpa iklan. Data Anda hanya tersimpan di peramban perangkat ini (localStorage) dan tidak pernah dikirim ke mana pun.</p>
+    <p class="footer-note">Dibuat untuk keluarga Indonesia · Semua angka dalam Rupiah (Rp).</p>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" id="modalBox"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
